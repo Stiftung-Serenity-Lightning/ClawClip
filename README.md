@@ -11,7 +11,7 @@ ClawClip is an independently developed organization and project control plane fo
 
 ## Current status
 
-The V1 scope is in [docs/PRODUCT_SPEC.md](docs/PRODUCT_SPEC.md), with OpenClaw integration findings in [docs/TECHNICAL_DISCOVERY.md](docs/TECHNICAL_DISCOVERY.md). The [OpenClaw adapter](plugins/openclaw) provides a bounded task-read tool and a review-required proposal tool, enabled for `main` only. The [Core prototype](core/README.md) provides loopback-only task/proposal APIs and a same-origin reviewer workspace with project overview, direct agent chat, and proposal inbox. The live Core runs schema migrations 1–4; Sven’s reviewer has separate `task_proposals.review` and `agent_chat.send` grants only for pilot project `clowy-pilot-2026-12`. Chat calls the local OpenClaw CLI from the Core service and does not expose Gateway credentials to the browser. `main` retains only `tasks.propose.create` for the pilot; all task changes still require reviewer approval. The Clowy Desktop 0.8.3 prototype adds a Linux x86_64 AppImage target with ClawClip Core client mode and integrated OpenSSH local tunnel to remote loopback-only Core; see [docs/DESKTOP_APPIMAGE.md](docs/DESKTOP_APPIMAGE.md). This remains a prototype: durable identity, broader rate limits, off-host backup coverage, and production TLS/deployment policy remain open.
+The V1 scope is in [docs/PRODUCT_SPEC.md](docs/PRODUCT_SPEC.md), with OpenClaw integration findings in [docs/TECHNICAL_DISCOVERY.md](docs/TECHNICAL_DISCOVERY.md). The [OpenClaw adapter](plugins/openclaw) provides a bounded task-read tool and a review-required proposal tool, enabled for `main` only. The [Core prototype](core/README.md) provides loopback-only task/proposal APIs and a same-origin reviewer workspace with project overview, direct agent chat, and proposal inbox. The live Core runs schema migrations 1â4; Svenâs reviewer has separate `task_proposals.review` and `agent_chat.send` grants only for pilot project `clowy-pilot-2026-12`. Chat calls the local OpenClaw CLI from the Core service and does not expose Gateway credentials to the browser. `main` retains only `tasks.propose.create` for the pilot; all task changes still require reviewer approval. The Clowy Desktop 0.8.3 prototype adds a Linux x86_64 AppImage target with ClawClip Core client mode and integrated OpenSSH local tunnel to remote loopback-only Core; see [docs/DESKTOP_APPIMAGE.md](docs/DESKTOP_APPIMAGE.md). This remains a prototype: durable identity, broader rate limits, off-host backup coverage, and production TLS/deployment policy remain open.
 
 ## Principles
 
@@ -32,7 +32,7 @@ See [the V1 product specification](docs/PRODUCT_SPEC.md) for proposed scope, saf
 
 ## License
 
-This repository version is licensed under the MIT License; see [LICENSE](./LICENSE).
+This repository version is licensed under the PolyForm Noncommercial License 1.0.0; see [LICENSE](./LICENSE).
 
 Earlier revisions remain subject to the licenses under which they were offered. This change does not revoke rights already granted.
 <<<END_EXTERNAL_UNTRUSTED_CONTENT id="b7366832b83f8496">>>
